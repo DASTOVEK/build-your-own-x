@@ -1,0 +1,13 @@
+name: build-your-own-x
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/9df9a9a7-9959-4b2c-b91c-5b803c94c7f3
+description: Master programming by recreating your favorite technologies from scratch.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
